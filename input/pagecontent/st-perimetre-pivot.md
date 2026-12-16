@@ -1,12 +1,19 @@
 Les données du périmètre pivot, telles que définies en annexe 1 du **Référentiel de sécurité, d'interopérabilité et d'éthique relatif à la portabilité des données des LGC**, doivent être exportées conformément aux formats indiqués dans le tableau ci-après. 
 
-Les formats standardisés DOIVENT être privilégiés pour les données destinées à être intégrées par le système destinatiare, lorsqu'ils sont nativement utilisés ou disponibles au sein du système émetteur. Lorsqu'un document existe dans un format standardisé, **il DOIT être exporté dans la version et le format dans laquelle il a été produit ou reçu, sans obligation de  conversion  vers une version plus récente des spécifications**. La documentation d'export doit préciser la version des spécifications ayant présidé à la production de chaque type de document.
+Les formats standardisés DOIVENT être privilégiés pour les données destinées à être intégrées par le système destinatiare, lorsqu'ils sont nativement utilisés ou disponibles au sein du système émetteur. Lorsqu'un document existe dans un format standardisé, **il DOIT être exporté dans la version et le format dans laquelle il a été produit ou reçu, sans obligation de conversion vers une version plus récente des spécifications**. La documentation d'export doit préciser la version des spécifications ayant présidé à la production de chaque type de document.
 
-**En complément des formats structurés détaillés ci-dessous, et destinés à être intégrés par le LGC destinataire, tous les documents du dossier patient DOIVENT être exportés dans un format de consultation de type PDF/A-1**. Cette représentation vise à garantir l’accès et la consultation des informations exportées, y compris en l’absence d’un logiciel capable d’exploiter les formats structurés associés.
+**En complément des formats structurés détaillés ci-dessous, et destinés à être intégrés par le LGC destinataire, tous les documents du dossier patient DOIVENT être exportés dans un format de consultation de type PDF. Lorsque le document n'est pas reçu au format PDF, ce format de consultation est PDF/A-1.** Cette représentation vise à garantir l'accès et la consultation des informations exportées, y compris en l'absence d'un logiciel capable d'exploiter les formats structurés associés.
+
+Un document au format de consultation doit être associé à chaque document du dossier patient, sans altération du document original. Le traitement appliqué dépend de la nature du document source :
+
+- **document produit par le logiciel d'origine** : généré nativement au format PDF/A-1 ;
+- **document reçu dans un format standardisé du CI-SIS** : converti en PDF/A-1 ;
+- **document reçu sous forme d'image ou de texte** : converti en PDF/A-1 ;
+- **document reçu au format PDF, conforme PDF/A-1 ou non (PDF standard)** : restitué tel quel, sans reconversion ni altération.
 
 Une archive XDM Patient doit par conséquent contenir : 
 - un lot de soumission (SUBSET) contenant un ou plusieurs documents structurés ;
-- les mêmes documents médicaux au format PDF/A-1
+- les mêmes documents médicaux au format PDF/A-1, ou en PDF standard lorsqu'ils ont été reçus dans ce format.
 
 <br>
 
@@ -119,6 +126,7 @@ Une archive XDM Patient doit par conséquent contenir :
         <td rowspan="8" style="vertical-align: middle;"> <!-- rowspan à mettre à jour si augmentation ou diminution du nombre de ligne -->
         <ul>
             <li> Format opposable : <span class="flag flag-opposable">PDF/A-1</span></li>
+            <li> Alternative : <span class="flag flag-alternatif">PDF standard restitué tel quel</span></li>
           </ul>
         </td>
         <td>
