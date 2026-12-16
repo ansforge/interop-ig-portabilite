@@ -24,9 +24,9 @@ Les données véhiculées dans le cadre de ce volet sont des données à caract�
 
 ### Imputabilité
 
-L'imputabilité du dépôt des documents est obtenue par une signature électronique de type XAdES utilisant un certificat de signature émis par l'IGC Santé exploitée par l'Agence du Numérique en Santé, conformément au référentiel « Force probante des documents de santé » de l'ANS. Cette signature est contenue dans le document SIGN.XML à la racine de l'archive de portabilité.
+L'imputabilité du dépôt des documents est obtenue par une signature électronique de type XAdES utilisant un certificat de signature émis par l'IGC Santé exploitée par l'Agence du Numérique en Santé, conformément au référentiel « Force probante des documents de santé » de l'ANS. Cette signature est contenue dans le document `SIGN.XML` à la racine de l'archive de portabilité.
 
-La signature porte sur la liste des archives Patient et Transverse incluses dans l'archive de portabilité. Les éléments signés sont l'ensemble des hash des archives, référencés par leur identifiant, associé à l'identifiant du `MANIFEST.XML` de l'archive de Portabilité.
+La signature porte sur la liste des archives Patient et Transverse incluses dans l'archive de portabilité. Les fichiers à signer sont les hash des archives ZIP et du dossier transverse, associés à l'identifiant du `MANIFEST.XML` de l'archive de Portabilité. Le `MANIFEST.XML` garantit l'intégrité alors que le `SIGN.XML` garanti l'imputabilité.
 
 Lors de la transaction « Export d'Archive de Portabilité » le système cible vérifie la signature et valide que le certificat utilisé pour la signature est un certificat émis par l'IGC Santé. Ce certificat doit correspondre à l'éditeur, tel que présenté dans la donnée « author » du manifest de l'archive de portabilité.
 
