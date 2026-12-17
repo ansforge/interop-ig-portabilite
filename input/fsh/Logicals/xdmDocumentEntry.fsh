@@ -46,7 +46,7 @@ Modèle logique  d’une fiche
 * practiceSetting 1..1 XDMCode "Contexte de l’acte qui a engendré la création du document."
 * practiceSetting from https://mos.esante.gouv.fr/NOS/JDV_J04-XdsPracticeSettingCode-CISIS/FHIR/JDV-J04-XdsPracticeSettingCode-CISIS (preferred)
 * type 1..1 XDMCode "Métadonnée représentant le type du document." "**Type Code**"
-* type from https://mos.esante.gouv.fr/NOS/JDV_J07-XdsTypeCode-CISIS/FHIR/JDV-J07-XdsTypeCode-CISIS (preferred)
+* type from JDVTypeCodeEtenduPortabilite (preferred)
 //* homeCommunityId  0..1 oid "Cette métadonnée correspond à l'identifiant de la communauté représentée par le système cible, si celui-ci offre les fonctionnalités de communication avec d'autres communautés, présentées dans le profil XCA d'IHE. Elle n'est pas utilisée par les transactions décrites dans ce volet."
 * referenceIdList 0..* XDMReferenceId "Cette métadonnée contient une liste d'un ou plusieurs identifiant(s) d'objet(s) associé(s) au document. Liste d'éléments de type CX du standard HL7 v2.5."
 
