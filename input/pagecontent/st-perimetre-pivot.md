@@ -180,7 +180,7 @@ Une archive XDM Patient doit par conséquent contenir :
         <!--  <td></td> case vide, alimentée par le rowspan de la première ligne -->
         <td>
           <ul>
-              <li>De préférence selon la terminologie <span class="flag flag-opposable">LOINC</span></li>
+              <li>De préférence selon la terminologie <span class="flag flag-prioritaire">LOINC</span></li>
               <li>Spécifications prioritaires pour un format CDA R2 Niveau 3 : <span class="flag flag-prioritaire"><a href="https://esante.gouv.fr/volet-cr-bio-compte-rendu-dexamens-de-biologie-medicale">Volet CR-BIO</a></span></li>
           </ul>
         </td>
