@@ -22,19 +22,17 @@ Les données véhiculées dans le cadre de ce volet sont des données à caract�
 \* L'ANSSI met à disposition le Référentiel Général de Sécurité et le guide des mécanismes cryptographiques qui précisent le cadre à suivre (protocoles et algorithmes de chiffrement sécurisés).
 
 
-### Imputabilité
+### Imputabilité et Intégrité
 
 L'imputabilité du dépôt des documents est obtenue par une signature électronique de type XAdES utilisant un certificat de signature émis par l'IGC Santé exploitée par l'Agence du Numérique en Santé, conformément au référentiel « Force probante des documents de santé » de l'ANS. Cette signature est contenue dans le document `SIGN.XML` à la racine de l'archive de portabilité.
 
-La signature porte sur la liste des archives Patient et Transverse incluses dans l'archive de portabilité. Les fichiers à signer sont les hash des archives ZIP et du dossier transverse, associés à l'identifiant du `MANIFEST.XML` de l'archive de Portabilité. Le `MANIFEST.XML` garantit l'intégrité alors que le `SIGN.XML` garanti l'imputabilité.
+La signature porte sur la liste des archives Patient et Transverse incluses dans l'archive de portabilité. Les éléments signés sont l'ensemble des hash des archives, référencés par leur identifiant, associé à l'identifiant du `MANIFEST.XML` de l'archive de Portabilité.
 
 Lors de la transaction « Export d'Archive de Portabilité » le système cible vérifie la signature et valide que le certificat utilisé pour la signature est un certificat émis par l'IGC Santé. Ce certificat doit correspondre à l'éditeur, tel que présenté dans la donnée « author » du manifest de l'archive de portabilité.
 
 Le document comportant la signature du lot de soumission est un document XML auquel sont associées des métadonnées permettant son indexation.
 
 Note de mise en œuvre : l'IGC Santé ne figure pas à ce jour sur la liste de confiance de l'ANSSI établie au titre du règlement (UE) n° 910/2014. Les signatures ainsi produites sont reconnues et opposables au sein de l'écosystème numérique santé français ; toutefois, les outils de vérification grand public (lecteurs PDF, navigateurs, suites bureautiques) peuvent, par défaut, ne pas reconnaître le certificat de signature. Les systèmes cibles mettant en œuvre ce volet veilleront à intégrer la vérification de cette signature dans leur chaîne de confiance ou à en informer les utilisateurs.
-
-### Intégrité
 
 Le contrôle d'intégrité peut être assuré par le même mécanisme que le mécanisme servant à l'imputabilité (signature électronique de type XAdES utilisant un certificat de signature émis par l'IGC Santé, conformément au référentiel « Force probante des documents de santé » de l'ANS.
 
