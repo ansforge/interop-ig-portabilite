@@ -6,7 +6,7 @@
     "status" : "release",
     "sequence" : "STU1",
     "title" : "Portabilité des données des Logiciels de Gestion de Cabinet (LGC)",
-    "first" : true,
+    "first" : false,
     "desc" : "Version ballot pour mise en concertation. Ce guide présente les spécifications fonctionnelles et techniques du volet Portabilité des données des Logiciels de Gestion de Cabinet (LGC). Ces dernières spécifient la structure d'une archive de Portabilité échangée entre deux logiciels",
     "ci-build" : "https://ansforge.github.io/IG-fhir-portabilite-lgc/main/ig",
     "category" : "Care Management",
