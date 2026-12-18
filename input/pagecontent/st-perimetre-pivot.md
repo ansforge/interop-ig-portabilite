@@ -1,12 +1,12 @@
 Les données du périmètre pivot, telles que définies en annexe 1 du **Référentiel de sécurité, d'interopérabilité et d'éthique relatif à la portabilité des données des LGC**, doivent être exportées conformément aux formats indiqués dans le tableau ci-après. 
 
-Les formats standardisés DOIVENT être privilégiés pour les données destinées à être intégrées par le système destinatiare, lorsqu'ils sont nativement utilisés ou disponibles au sein du système émetteur. Lorsqu'un document existe dans un format standardisé, **il DOIT être exporté dans la version et le format dans laquelle il a été produit ou reçu, sans obligation de  conversion  vers une version plus récente des spécifications**. La documentation d'export doit préciser la version des spécifications ayant présidé à la production de chaque type de document.
+Les formats standardisés DOIVENT être privilégiés pour les données destinées à être intégrées par le système destinatiare, lorsqu'ils sont nativement utilisés ou disponibles au sein du système émetteur. Lorsqu'un document existe dans un format standardisé, **il DOIT être exporté dans la version et le format dans laquelle il a été produit ou reçu, sans obligation de conversion vers une version plus récente des spécifications**. La documentation d'export doit préciser la version des spécifications ayant présidé à la production de chaque type de document.
 
-**En complément des formats structurés détaillés ci-dessous, et destinés à être intégrés par le LGC destinataire, tous les documents du dossier patient DOIVENT être exportés dans un format de consultation de type PDF/A-1**. Cette représentation vise à garantir l’accès et la consultation des informations exportées, y compris en l’absence d’un logiciel capable d’exploiter les formats structurés associés.
+**En complément des formats structurés détaillés ci-dessous, et destinés à être intégrés par le LGC destinataire, tous les documents du dossier patient DOIVENT être exportés dans un format de consultation de type PDF (de préférence PDF/A-1).** Cette représentation vise à garantir l'accès et la consultation des informations exportées, y compris en l'absence d'un logiciel capable d'exploiter les formats structurés associés.
 
 Une archive XDM Patient doit par conséquent contenir : 
 - un lot de soumission (SUBSET) contenant un ou plusieurs documents structurés ;
-- les mêmes documents médicaux au format PDF/A-1
+- les mêmes documents médicaux au format PDF (de préférence PDF/A-1).
 
 <br>
 
@@ -118,7 +118,8 @@ Une archive XDM Patient doit par conséquent contenir :
         </td>
         <td rowspan="8" style="vertical-align: middle;"> <!-- rowspan à mettre à jour si augmentation ou diminution du nombre de ligne -->
         <ul>
-            <li> Format opposable : <span class="flag flag-opposable">PDF/A-1</span></li>
+            <li> Format prioritaire : <span class="flag flag-prioritaire">PDF/A-1</span></li>
+            <li> Alternative : <span class="flag flag-alternatif">PDF standard</span></li>
           </ul>
         </td>
         <td>
@@ -179,7 +180,7 @@ Une archive XDM Patient doit par conséquent contenir :
         <!--  <td></td> case vide, alimentée par le rowspan de la première ligne -->
         <td>
           <ul>
-              <li>Terminologie obligatoire :  <span class="flag flag-opposable">LOINC</span></li>
+              <li>De préférence selon la terminologie <span class="flag flag-prioritaire">LOINC</span></li>
               <li>Spécifications prioritaires pour un format CDA R2 Niveau 3 : <span class="flag flag-prioritaire"><a href="https://esante.gouv.fr/volet-cr-bio-compte-rendu-dexamens-de-biologie-medicale">Volet CR-BIO</a></span></li>
           </ul>
         </td>

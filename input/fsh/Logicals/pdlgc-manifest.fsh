@@ -29,6 +29,13 @@ Description: "Le fichier MANIFEST.XML porte les métadonnées globales de l'expo
     * type 1..1 code "PATIENT | TRANSVERSE"
     * type from VS_PDLGC_ArchiveType
     * patientId 0..1 XDMPatientId "Identifiant du Patient s'il s'agit d'une archive XDM Patient"
+    * identity 0..1 BackboneElement "Traits d'identité du patient au sens de l'INS, présents uniquement pour une archive de type PATIENT. Permettent l'identification directe du patient sans intervention d'un LGC."
+    * identity ^extension[$xml-name].valueString = "PatientIdentity"
+      * birthName 0..1 string "Nom de naissance"
+      * birthGivenName 0..* string "Liste ordonnées des prénoms de naissance, le premier item est le prénom de l'acte de naissance"
+      * gender 0..1 code "Sexe administratif"
+      * birthDate 0..1 date "Date de naissance"
+      * birthPlaceCode 0..1 code "Commune de naissance de la personne. Code officiel géographique (COG) de la commune."
     * size 1..1 integer "Taille de l'archive zip"
     * hash 1..1 string "Hash SHA-256 de l'archive concernée"
 

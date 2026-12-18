@@ -9,15 +9,13 @@ skinparam component {
   FontStyle bold
 }
 
-package "Export de données de santé" as export_sante #Seashell {
-  package "Portabilité de données LGC" as portabilite #Azure {
-    component "Export d'archive de portabilité" as c_export_archive [[specs-main-flux-export-archive-portabilite.html{Voir les spécifications}]]
+package "Export de donn<U+00E9>es de sant<U+00E9>" as export_sante #Seashell {
+  package "Portabilit<U+00E9> de donn<U+00E9>es LGC" as portabilite #Azure {
+    component "Export d'archive de portabilit<U+00E9>" as c_export_archive [[specs-main-flux-export-archive-portabilite.html{Voir les sp<U+00E9>cifications}]]
   }
-  package "Échanges de documents de santé via MSS" as echanges_mss #Azure {
-    component "Message électronique de santé sécurisé" as c_mss [[https://esante.gouv.fr/volet-echange-de-documents-de-sante{Voir les spécifications}]]
+  package "<U+00C9>changes de documents de sant<U+00E9> via MSS" as echanges_mss #Azure {
+    component "Message <U+00E9>lectronique de sant<U+00E9> s<U+00E9>curis<U+00E9>" as c_mss [[https://esante.gouv.fr/volet-echange-de-documents-de-sante{Voir les sp<U+00E9>cifications}]]
   }
 }
 
 @enduml
-
-

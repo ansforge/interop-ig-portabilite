@@ -1,3 +1,7 @@
+**Format d'encodage des fichiers**
+
+Le format d'encodage des fichiers doit être `UTF-8`.
+
 **Format de nommage pour les fichiers et répertoire des lots de soumission (`SUBSET`) des archives XDM**
 
 Les noms des répertoires et des fichiers inclus dans l'archive Patient XDM doivent être conformes à la norme ISO 9660 niveau 1, comme défini dans le profil IHE_XDM : 
