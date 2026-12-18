@@ -8,12 +8,11 @@ description: Architecture d'archive de portabilité des données LGC
 publisher:
   name: Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris
   url: https://esante.gouv.fr
-status: draft
-version: 0.1.0-ballot
+status: active
+version: 0.1.0
 fhirVersion: 4.0.1
 copyrightYear: 2020+
-# releaseLabel: trial-use
-releaseLabel: draft
+releaseLabel: trial-use
 
 jurisdiction: urn:iso:std:iso:3166#FR "France (la)"
 
