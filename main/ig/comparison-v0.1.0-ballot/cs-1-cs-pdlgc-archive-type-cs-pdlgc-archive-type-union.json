@@ -1,0 +1,24 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "4b0d0994-a83f-4834-93b1-a8ebe9cd284e-2",
+  "url" : "http://hl7.org/fhir/comparison/CodeSystem/4b0d0994-a83f-4834-93b1-a8ebe9cd284e-2",
+  "name" : "UnionCS_PDLGC_ArchiveTypeAndCS_PDLGC_ArchiveType",
+  "title" : "Union of Type d'archive And Type d'archive",
+  "status" : "draft",
+  "date" : "2026-12-18T11:08:09+00:00",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "FR",
+      "display" : "France (la)"
+    }]
+  }],
+  "concept" : [{
+    "code" : "PATIENT",
+    "display" : "Archive stockant les données médicales et administratives d'un patient"
+  },
+  {
+    "code" : "TRANSVERSE",
+    "display" : "Archive stockant les données transverses associées à un praticien ou une structure"
+  }]
+}

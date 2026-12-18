@@ -1,0 +1,28 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "c6817c05-12dc-4f59-844f-c9e4e2f9a852-11",
+  "url" : "http://hl7.org/fhir/comparison/CodeSystem/c6817c05-12dc-4f59-844f-c9e4e2f9a852-11",
+  "name" : "UnionCS_PDLGC_TelecomTypeAndCS_PDLGC_TelecomType",
+  "title" : "Union of Type de moyen de communication And Type de moyen de communication",
+  "status" : "draft",
+  "date" : "2026-12-18T09:39:22+00:00",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "FR",
+      "display" : "France (la)"
+    }]
+  }],
+  "concept" : [{
+    "code" : "TEL",
+    "display" : "Téléphone"
+  },
+  {
+    "code" : "EMAIL",
+    "display" : "Email"
+  },
+  {
+    "code" : "FAX",
+    "display" : "Fax"
+  }]
+}

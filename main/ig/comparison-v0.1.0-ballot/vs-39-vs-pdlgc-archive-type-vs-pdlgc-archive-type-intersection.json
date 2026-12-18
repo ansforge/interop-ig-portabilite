@@ -1,0 +1,16 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "4b0d0994-a83f-4834-93b1-a8ebe9cd284e-33",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/4b0d0994-a83f-4834-93b1-a8ebe9cd284e-33",
+  "name" : "IntersectionVS_PDLGC_ArchiveTypeAndVS_PDLGC_ArchiveType",
+  "title" : "Intersection of PDLGC Type d'archive And PDLGC Type d'archive",
+  "status" : "draft",
+  "date" : "2026-12-18T11:08:09+00:00",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "FR",
+      "display" : "France (la)"
+    }]
+  }]
+}

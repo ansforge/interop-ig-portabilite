@@ -1,0 +1,28 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "fb06f3db-b185-48b6-bbfa-a96fb7859191-12",
+  "url" : "http://hl7.org/fhir/comparison/CodeSystem/fb06f3db-b185-48b6-bbfa-a96fb7859191-12",
+  "name" : "IntersectionCS_PDLGC_TelecomTypeAndCS_PDLGC_TelecomType",
+  "title" : "Intersection of Type de moyen de communication And Type de moyen de communication",
+  "status" : "draft",
+  "date" : "2026-12-18T09:56:08+00:00",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "FR",
+      "display" : "France (la)"
+    }]
+  }],
+  "concept" : [{
+    "code" : "TEL",
+    "display" : "Téléphone"
+  },
+  {
+    "code" : "EMAIL",
+    "display" : "Email"
+  },
+  {
+    "code" : "FAX",
+    "display" : "Fax"
+  }]
+}

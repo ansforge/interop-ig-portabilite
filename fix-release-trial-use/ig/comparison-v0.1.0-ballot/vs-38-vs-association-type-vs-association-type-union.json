@@ -1,0 +1,16 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "c6817c05-12dc-4f59-844f-c9e4e2f9a852-29",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/c6817c05-12dc-4f59-844f-c9e4e2f9a852-29",
+  "name" : "UnionVS_XDM_AssociationTypeAndVS_XDM_AssociationType",
+  "title" : "Union of Type d'association XDS (VS) And Type d'association XDS (VS)",
+  "status" : "draft",
+  "date" : "2026-12-18T09:39:22+00:00",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "FR",
+      "display" : "France (la)"
+    }]
+  }]
+}

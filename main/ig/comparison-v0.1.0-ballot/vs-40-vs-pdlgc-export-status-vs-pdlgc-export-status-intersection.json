@@ -1,0 +1,16 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "4b0d0994-a83f-4834-93b1-a8ebe9cd284e-36",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/4b0d0994-a83f-4834-93b1-a8ebe9cd284e-36",
+  "name" : "IntersectionVS_PDLGC_ExportStatusAndVS_PDLGC_ExportStatus",
+  "title" : "Intersection of PDLGC Statut de l'export And PDLGC Statut de l'export",
+  "status" : "draft",
+  "date" : "2026-12-18T11:08:09+00:00",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "FR",
+      "display" : "France (la)"
+    }]
+  }]
+}
